@@ -19,10 +19,10 @@ Xyner Nova 通过 Xposed 框架为已接入的 Android 应用提供界面与交�
 
 | 项目 | 信息 |
 | --- | --- |
-| 当前发行 | **1.0.22（73） · 正式版** |
-| 发布页 | [Xyner Nova 1.0.22](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.22) |
-| APK 下载 | [Xyner-Nova-1.0.22.apk](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.22/Xyner-Nova-1.0.22.apk) |
-| 文件大小 | 29,619,482 字节（约 28.25 MiB） |
+| 当前发行 | **1.0.23（74） · 正式版** |
+| 发布页 | [Xyner Nova 1.0.23](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.23) |
+| APK 下载 | [Xyner-Nova-1.0.23.apk](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.23/Xyner-Nova-1.0.23.apk) |
+| 文件大小 | 29,654,530 字节（约 28.28 MiB） |
 | 应用包名 | `cn.xyner.nova` |
 | 最低系统 | Android 9（API 28） |
 | 框架要求 | 兼容 Xposed 的运行环境；模块声明最低 Xposed API 93 |
@@ -32,10 +32,10 @@ Xyner Nova 通过 Xposed 框架为已接入的 Android 应用提供界面与交�
 SHA-256：
 
 ```text
-205aea6f51fd912d3cb0a2332203679a1d7759ae0b17ce7d1d076c7c6462a1df
+b32840de9b8bd7451c36514b89731d3079e9a616023621dd19f55533210c62e1
 ```
 
-可以使用发布附件中的 [SHA256SUMS.txt](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.22/SHA256SUMS.txt) 核对 APK。请在 **Assets** 中下载 APK；GitHub 自动提供的 Source code 压缩包是本介绍仓库的文件。
+可以使用发布附件中的 [SHA256SUMS.txt](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.23/SHA256SUMS.txt) 核对 APK。请在 **Assets** 中下载 APK；GitHub 自动提供的 Source code 压缩包是本介绍仓库的文件。
 
 ## 主要功能
 
@@ -48,11 +48,11 @@ SHA-256：
 | TikTok | 地区与匹配运营商、无水印保存与下载限制解除、自动倍速与翻页、内容筛选、双击与长按控制、沉浸式全屏、顶部频道及拍摄入口隐藏、原生预留间距移除、本人主页本地计数、广告／升级／插入拦截 |
 | 小红书 | Live 照片去水印保存并保留动态播放 |
 | 百度贴吧 | 自动签到与新关注补签，支持账号和日期隔离 |
-| 红果短剧 | 右侧控件、上下控件与全屏按钮分别隐藏，底部商城及赚钱／福利入口分别隐藏，播放手势、暂停控制与自动最高画质选项 |
+| 红果短剧 | 右侧控件、上下控件与全屏按钮分别隐藏，底部商城及赚钱／福利入口分别隐藏，播放手势、暂停控制与自动最高画质选项，7.4.5.32 新设置页支持 Nova 菜单 |
 | 快手与快手极速版 | 无水印图片／视频保存、解除普通视频下载限制、首页／发现与精选推荐筛选 |
-| 功能准备 | 宿主菜单实时进度、未就绪原因与徽章、内容自适应详情、宿主与 Nova 的版本及版本码、重新检查、离线就绪状态、重开指引和可独立关闭的准备轻提示；局部安装未完成不等于整个功能不可用 |
+| 功能准备 | 宿主菜单实时进度、未就绪原因与徽章、内容自适应详情、宿主与 Nova 的版本及版本码、重新检查、离线就绪状态、重开指引和可独立关闭的准备轻提示；局部安装未完成不等于整个功能不可用；检测到旧版 Xyner 同时加载时提醒 |
 | Nova 更新 | 新版提醒、手动检查、跨宿主提醒同步、后台下载与断点续传、另存安装包及小米、红米和 POCO 安装兼容与失败重试 |
-| 首页与 App 列表 | 紧凑反馈／更新／开通会员入口；优先显示已有缓存，后台更新列表并保留滚动位置，结合当前 Nova 版本，推荐同包变体中兼容的已验证版本 |
+| 首页与 App 列表 | 液态玻璃底栏（Android 13 及以上硬件加速设备）；紧凑反馈／更新／开通会员入口；优先显示已有缓存，后台更新列表并保留滚动位置，结合当前 Nova 版本，推荐同包变体中兼容的已验证版本 |
 | 账号 | 登录、二级密码与授权管理、靓号查看及绑定管理、宿主内每日签到入口、连签与积分兑换 |
 | 多邻国 | Max 显示与答题功能，支持故事课连续继续及电台听力判断题无视错题 |
 | 云备份 | 创建和管理宿主设置、业务记录及关联资源备份，支持合并或覆盖恢复；需要云备份资格。加密本地备份可由同一 Nova 账号恢复，独立于云备份额度 |
@@ -99,14 +99,14 @@ SHA-256：
 
 ## 最新更新
 
-1.0.22：
+1.0.23：
 
-- [适配] 适配 Soul 6.43.0，保留 6.38.0 支持。
-- [修复] 修复新版 Soul 的聊天时间间隔、主页计数、隐藏最近互动列表、语音瞬间及按轮数清理会话的适配问题。
-- [修复] 修复 Soul 6.43.0 撤回文案、消息转发、新消息恢复隐藏会话和按账号定位不可用的问题。
-- [修复] 根据当前 Nova 版本推荐兼容的宿主版本。
-- [新增] Soul 菜单增加“SO正常”状态及版本不匹配提醒。
-- [优化] 优化 Soul 主页访客、声音名片、重复访问与播放、每日福利的请求兼容性。
+- [新增] 同一 App 同时加载 Nova 和旧版 Xyner 时，提示用户关闭旧版对该 App 的作用域。
+- [优化] Nova 首页底栏采用液态玻璃。Android 13 及以上且支持硬件加速时启用，其余设备沿用实色底栏。
+- [适配] 红果 7.4.5.32 的新版设置页支持打开 Nova 菜单。
+- [修复] 修复红果 7.3.1.32 和 7.4.5.32 的「解锁离线阅读/下载」适配问题。
+- [修复] 修复 Soul 跨日后自动签到、上线隐身和每日福利无法继续运行的问题。
+- [修复] 修复微信入群和退群提醒的事件文案。成员没有群昵称时，使用联系人备注或昵称。
 
 素材社区规则：所有用户可浏览素材列表；发布、下载、完整预览和语音试听需要云备份权限。普通用户每份素材不超过 1MiB，默认每天可分享 10 份；无云备份权限用户可点赞、收藏，评论默认关闭，以当前规则为准。发布违法违规内容将直接封禁整个 Nova 账号。
 
@@ -120,7 +120,7 @@ SHA-256：
 - **版本兼容**：[提交宿主适配反馈](https://github.com/ALittle-Cool/Xyner-Nova-Public/issues/new?template=compatibility_report.yml)，注明宿主包名、版本和设备环境。
 - **功能建议**：[提交建议](https://github.com/ALittle-Cool/Xyner-Nova-Public/issues/new?template=feature_request.yml)，描述使用场景与期望效果。
 - **使用问答**：[Q&A](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/categories/q-a)；**设置经验与分享**：[Discussions](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions)。
-- **交流导航**：[欢迎交流与反馈指引](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/2)；**本版本交流**：[1.0.22 讨论](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/203)。
+- **交流导航**：[欢迎交流与反馈指引](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/2)；**本版本交流**：[1.0.23 讨论](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/208)。
 
 反馈前请搜索已有话题；截图和报告请先移除账号凭据、联系方式与聊天内容。查看 [反馈说明](SUPPORT.md) 和 [安全问题报告方式](SECURITY.md)。
 
