@@ -19,10 +19,10 @@ Xyner Nova 通过 Xposed 框架为已接入的 Android 应用提供界面与交�
 
 | 项目 | 信息 |
 | --- | --- |
-| 当前发行 | **1.0.24（75） · 正式版** |
-| 发布页 | [Xyner Nova 1.0.24](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.24) |
-| APK 下载 | [Xyner-Nova-1.0.24.apk](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.24/Xyner-Nova-1.0.24.apk) |
-| 文件大小 | 29,654,526 字节（约 28.28 MiB） |
+| 当前发行 | **1.0.25（76） · 正式版** |
+| 发布页 | [Xyner Nova 1.0.25](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.25) |
+| APK 下载 | [Xyner-Nova-1.0.25.apk](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.25/Xyner-Nova-1.0.25.apk) |
+| 文件大小 | 29,739,258 字节（约 28.36 MiB） |
 | 应用包名 | `cn.xyner.nova` |
 | 最低系统 | Android 9（API 28） |
 | 框架要求 | 兼容 Xposed 的运行环境；模块声明最低 Xposed API 93 |
@@ -32,10 +32,10 @@ Xyner Nova 通过 Xposed 框架为已接入的 Android 应用提供界面与交�
 SHA-256：
 
 ```text
-bbfcf5135e3fc22708f9013d4ccb66d5666df051895ae92f9bbac50ff9a61a74
+1bb98c6551387cf08f3bd44925767a93ec9ba059f894fe8a8a9a0096d8ffe0b4
 ```
 
-可以使用发布附件中的 [SHA256SUMS.txt](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.24/SHA256SUMS.txt) 核对 APK。请在 **Assets** 中下载 APK；GitHub 自动提供的 Source code 压缩包是本介绍仓库的文件。
+可以使用发布附件中的 [SHA256SUMS.txt](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.25/SHA256SUMS.txt) 核对 APK。请在 **Assets** 中下载 APK；GitHub 自动提供的 Source code 压缩包是本介绍仓库的文件。
 
 ## 主要功能
 
@@ -50,7 +50,7 @@ bbfcf5135e3fc22708f9013d4ccb66d5666df051895ae92f9bbac50ff9a61a74
 | 百度贴吧 | 自动签到与新关注补签，支持账号和日期隔离 |
 | 红果短剧 | 右侧控件、上下控件与全屏按钮分别隐藏，底部商城及赚钱／福利入口分别隐藏，播放手势、暂停控制与自动最高画质选项，7.4.5.32 新设置页支持 Nova 菜单 |
 | 快手与快手极速版 | 无水印图片／视频保存、解除普通视频下载限制、首页／发现与精选推荐筛选 |
-| 功能准备 | 宿主菜单实时进度、未就绪原因与徽章、内容自适应详情、宿主与 Nova 的版本及版本码、重新检查、离线就绪状态、重开指引和可独立关闭的准备轻提示；局部安装未完成不等于整个功能不可用；检测到旧版 Xyner 同时加载时提醒 |
+| 功能准备 | 宿主菜单单行进度、按状态分组的准备详情、固定的重新检查和复制报告入口、未就绪原因与徽章、内容自适应详情、宿主与 Nova 的版本及版本码、重新检查、离线就绪状态、重开指引和可独立关闭的准备轻提示；局部安装未完成不等于整个功能不可用；检测到旧版 Xyner 同时加载时提醒 |
 | Nova 更新 | 新版提醒、手动检查先显示检查结果，点击立即更新后打开下载窗口、跨宿主提醒同步、后台下载与断点续传、另存安装包及小米、红米和 POCO 安装兼容与失败重试 |
 | 首页与 App 列表 | 液态玻璃底栏（Android 13 及以上硬件加速设备）；紧凑反馈／更新／开通会员入口；已安装的 App 优先显示；优先显示已有缓存，后台更新列表并保留滚动位置，结合当前 Nova 版本，推荐同包变体中兼容的已验证版本 |
 | 账号 | 登录、二级密码与授权管理、靓号查看及绑定管理、宿主内每日签到入口、连签与积分兑换 |
@@ -99,11 +99,21 @@ bbfcf5135e3fc22708f9013d4ccb66d5666df051895ae92f9bbac50ff9a61a74
 
 ## 最新更新
 
-1.0.24：
+1.0.25
 
-- [修复] 开启抖音“去除更新弹窗”后，屏蔽带“退出应用”的强制更新弹窗。
-- [优化] Nova 首页 App 列表优先显示已安装的应用。
-- [修复] 手动检查更新时先显示检查结果，点击“立即更新”后再打开下载窗口。
+- [适配] 抖音 41.3.0，修复启动广告拦截、组件隐藏、评论发布相关功能、分享列表密友隐藏、本人主页计数显示及私信续火花的兼容问题，并恢复启动后自动准备。
+- [适配] 抖音极速版 41.4.0，修复密友、本人主页计数、组件隐藏和启动广告拦截，并恢复 Live 图集转视频的无水印保存。
+- [修复] 恢复抖音极速版 41.2.0 和 41.4.0 的私聊语音文件替换。
+- [适配] 多邻国 6.106.7 中国版，修复配配乐、空答案检查、故事课继续与答题，以及部分电台听力题的兼容问题。
+- [修复] 恢复红果短剧 7.4.7.32 双击打开评论区。
+- [修复] 修复最右 7.5.7 评论区的性别与地区显示。
+- [优化] 简化宿主兼容状态摘要和功能准备卡片。准备详情按状态分组，内容可滚动，底部固定重新检查和复制报告入口。
+
+### 已验证的新版宿主
+
+- [适配] 已验证并更新推荐版本，包括Soul 6.44.0、陌陌 9.23.6、西瓜视频 10.8.6、小红书 9.57.0、皮皮虾 6.6.5、皮皮搞笑 2.99.410。
+- [适配] 已验证并更新推荐版本，包括快手 14.10.40.51486、快手极速版 14.10.40.12117、百度贴吧 22.15.1.1。
+- [适配] 已验证并更新推荐版本，包括番茄免费小说 7.4.7.32、番茄畅听 6.8.2.32、七猫免费小说 8.12、盐言故事 2.23.0。
 
 素材社区规则：所有用户可浏览素材列表；发布、下载、完整预览和语音试听需要云备份权限。普通用户每份素材不超过 1MiB，默认每天可分享 10 份；无云备份权限用户可点赞、收藏，评论默认关闭，以当前规则为准。发布违法违规内容将直接封禁整个 Nova 账号。
 
@@ -117,7 +127,7 @@ bbfcf5135e3fc22708f9013d4ccb66d5666df051895ae92f9bbac50ff9a61a74
 - **版本兼容**：[提交宿主适配反馈](https://github.com/ALittle-Cool/Xyner-Nova-Public/issues/new?template=compatibility_report.yml)，注明宿主包名、版本和设备环境。
 - **功能建议**：[提交建议](https://github.com/ALittle-Cool/Xyner-Nova-Public/issues/new?template=feature_request.yml)，描述使用场景与期望效果。
 - **使用问答**：[Q&A](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/categories/q-a)；**设置经验与分享**：[Discussions](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions)。
-- **交流导航**：[欢迎交流与反馈指引](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/2)；**本版本交流**：[1.0.24 讨论](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/209)。
+- **交流导航**：[欢迎交流与反馈指引](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/2)；**本版本交流**：[1.0.25 讨论](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/211)。
 
 反馈前请搜索已有话题；截图和报告请先移除账号凭据、联系方式与聊天内容。查看 [反馈说明](SUPPORT.md) 和 [安全问题报告方式](SECURITY.md)。
 
