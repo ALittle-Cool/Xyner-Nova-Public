@@ -19,10 +19,10 @@ Xyner Nova 通过 Xposed 框架为已接入的 Android 应用提供界面与交�
 
 | 项目 | 信息 |
 | --- | --- |
-| 当前发行 | **1.0.28（79） · 正式版** |
-| 发布页 | [Xyner Nova 1.0.28](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.28) |
-| APK 下载 | [Xyner-Nova-1.0.28.apk](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.28/Xyner-Nova-1.0.28.apk) |
-| 文件大小 | 30,435,303 字节（约 29.03 MiB） |
+| 当前发行 | **1.0.29（80） · 正式版** |
+| 发布页 | [Xyner Nova 1.0.29](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/tag/v1.0.29) |
+| APK 下载 | [Xyner-Nova-1.0.29.apk](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.29/Xyner-Nova-1.0.29.apk) |
+| 文件大小 | 30,435,299 字节（约 29.03 MiB） |
 | 应用包名 | `cn.xyner.nova` |
 | 最低系统 | Android 9（API 28） |
 | 框架要求 | 兼容 Xposed 的运行环境；模块声明最低 Xposed API 93 |
@@ -32,10 +32,10 @@ Xyner Nova 通过 Xposed 框架为已接入的 Android 应用提供界面与交�
 SHA-256：
 
 ```text
-0f0c2b76f4b170d95d00ae91052e960988bb64d9d50b5e3f4d4e45fbf4699c15
+825b73c611ff2123799267cb82f9a534bfd43f2ae266a24bf28b5f258ec1b03e
 ```
 
-可以使用发布附件中的 [SHA256SUMS.txt](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.28/SHA256SUMS.txt) 核对 APK。请在 **Assets** 中下载 APK；GitHub 自动提供的 Source code 压缩包是本介绍仓库的文件。
+可以使用发布附件中的 [SHA256SUMS.txt](https://github.com/ALittle-Cool/Xyner-Nova-Public/releases/download/v1.0.29/SHA256SUMS.txt) 核对 APK。请在 **Assets** 中下载 APK；GitHub 自动提供的 Source code 压缩包是本介绍仓库的文件。
 
 ## 主要功能
 
@@ -99,12 +99,9 @@ SHA-256：
 
 ## 最新更新
 
-1.0.28
+1.0.29
 
-- [修复] 微信 8.0.80 Flutter 好友相册的缓存显示和防撤回失效问题，支持 arm64-v8a。
-- [修复] 微信首页“＋”菜单追加项显示和点击异常。
-- [修复] Soul AI 自动回复白黑名单加载异常，恢复按选定对象回复。
-- [优化] 功能准备报告复制时包含进度、未就绪项目和处理建议。
+- [修复] 修复微信 8.0.80“查看已缓存的隐藏朋友圈”和“朋友圈防撤回”功能准备一直安装中或安装未完成的问题。
 
 素材社区规则：所有用户可浏览素材列表；发布、下载、完整预览和语音试听需要云备份权限。普通用户每份素材不超过 1MiB，默认每天可分享 10 份；无云备份权限用户可点赞、收藏，评论默认关闭，以当前规则为准。发布违法违规内容将直接封禁整个 Nova 账号。
 
@@ -118,7 +115,7 @@ SHA-256：
 - **版本兼容**：[提交宿主适配反馈](https://github.com/ALittle-Cool/Xyner-Nova-Public/issues/new?template=compatibility_report.yml)，注明宿主包名、版本和设备环境。
 - **功能建议**：[提交建议](https://github.com/ALittle-Cool/Xyner-Nova-Public/issues/new?template=feature_request.yml)，描述使用场景与期望效果。
 - **使用问答**：[Q&A](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/categories/q-a)；**设置经验与分享**：[Discussions](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions)。
-- **交流导航**：[欢迎交流与反馈指引](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/2)；**本版本交流**：[1.0.28 讨论](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/234)。
+- **交流导航**：[欢迎交流与反馈指引](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/2)；**本版本交流**：[1.0.29 讨论](https://github.com/ALittle-Cool/Xyner-Nova-Public/discussions/237)。
 
 反馈前请搜索已有话题；截图和报告请先移除账号凭据、联系方式与聊天内容。查看 [反馈说明](SUPPORT.md) 和 [安全问题报告方式](SECURITY.md)。
 
